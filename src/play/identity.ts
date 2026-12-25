@@ -1,0 +1,10 @@
+export const GAME_NAME = "Mango Sprint";
+export const TAGLINE = "Keep your campus shuttle moving through the rainy gate traffic.";
+export const PLACE = "Main gate road · Evening rush";
+export const HOW = ["Tap the left or right side, or press Left and Right, to change lane.","Grab fare tickets in a row for bigger points. Passing traffic closely earns a bonus.","Three bumps and the shuttle is pulled over. The road gets faster as you go."];
+export const SUBJECT = "Gate shuttle";
+export const SUBJECT_LABEL = "Shuttle fleet";
+export const GAME_ID: string = "lane-racer";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
